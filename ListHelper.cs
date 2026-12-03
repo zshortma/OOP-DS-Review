@@ -328,4 +328,25 @@ public class ListHelper
         return result.ToString();
     }
 
+    /*
+    530. Minimum Absolute Difference in BST
+    int diff = int.MaxValue;
+    int pre = int.MaxValue;
+
+    private void Find(TreeNode root) {
+        if (root == null) {
+            return;
+        }
+        Find(root.left);
+        diff = Math.Min(diff, Math.Abs(root.val - pre));
+        pre = root.val;
+        Find(root.right);
+    }
+
+    public int GetMinimumDifference(TreeNode root) {
+        Find(root);
+        return diff;
+    }
+    */
+
 }
